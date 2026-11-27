@@ -133,4 +133,4 @@ npm pack --dry-run
 
 CI runs behavioral checks on Linux and Windows with Node 18, 22, and 24. Tests exercise evidence failures, staleness, gates, ownership, splits, path safety, recovery, and CLI behavior.
 
-Created by **Satyabodhi AI**. Maintained on GitHub by [Sujit Sarkar](https://github.com/Sujitsarkar16). Released under the [MIT license](LICENSE).
+Created by **Sujit sarkar**. Maintained on GitHub by [Sujit Sarkar](https://github.com/Sujitsarkar16). Released under the [MIT license](LICENSE).
